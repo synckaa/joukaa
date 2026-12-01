@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Joukaa
+Comment=Local connection for a more open internet
+Exec=joukaa
+Icon=joukaa
+Terminal=false
+Categories=Network;Utility;
+StartupWMClass=joukaa
